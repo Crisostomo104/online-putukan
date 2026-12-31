@@ -1,0 +1,48 @@
+# ===== Secrets / environment — NEVER commit (no .example exception) =====
+.env
+.env.*
+*.env
+*.key
+*.pem
+secrets/
+secrets/*.json
+config/*.key
+
+# ===== Databases & DB dumps =====
+database/
+*.sql
+*.sql.gz
+*.db
+*.sqlite
+*.sqlite3
+
+# ===== Logs =====
+/storage/logs/
+*.log
+
+# ===== Caches =====
+/storage/framework/cache/
+/storage/framework/sessions/
+/storage/framework/views/
+.cache/
+cache/
+
+# ===== Uploads / user content =====
+uploads/
+/public/uploads/
+/storage/app/public/
+
+# ===== Dependencies =====
+/vendor/
+vendor/
+/node_modules/
+node_modules/
+
+# ===== Editor / FTP config =====
+.vscode/sftp.json
+
+# Local workspace and previews
+/.loads/
+/Barangay-1541.mp4
+/Barangay-1541.png
+/Fireworks.png
